@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Penjelajah Dunia Mini</title>
+  <meta name="description" content="Game 2D pixel penjelajah dunia: naik mobil, kapal, pesawat, dan jet untuk menemukan 8 landmark. Dibuat dengan HTML dan Three.js.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stage"></div>
+  <div id="touch" aria-label="Kontrol sentuh">
+    <div class="pad left"><button data-hold="left" aria-label="Belok kiri">&#9664;</button><button data-hold="right" aria-label="Belok kanan">&#9654;</button></div>
+    <div class="veh">
+      <button data-veh="0" aria-label="Mobil">1 &#128663;</button>
+      <button data-veh="1" aria-label="Kapal">2 &#128674;</button>
+      <button data-veh="2" aria-label="Pesawat">3 &#9992;&#65039;</button>
+      <button data-veh="3" aria-label="Jet">4 JET</button>
+    </div>
+    <div class="pad right"><button data-hold="brake">REM</button><button data-hold="gas">GAS</button></div>
+  </div>
+  <noscript>Game ini membutuhkan JavaScript.</noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
