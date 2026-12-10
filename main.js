@@ -1,4 +1,4 @@
-// main.js - titik masuk: gabungkan dunia, game, input, render, dan Three.js.
+// main.js - titik masuk: gabungkan dunia, game, input, render, dan Canvas2D.
 import { buildWorld } from './world.js';
 import { Game } from './game.js';
 import { Input } from './input.js';
