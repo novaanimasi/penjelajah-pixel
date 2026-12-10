@@ -1,5 +1,5 @@
 // render.js - semua gambar pixel-art digambar ke kanvas kecil 256x144 (tanpa aset gambar).
-// Kanvas ini kemudian ditampilkan oleh Three.js sebagai tekstur (lihat present.js).
+// Kanvas ini kemudian ditampilkan langsung ke layar lewat Canvas2D (lihat present.js).
 import { TILE, MW, MH, WORLD_W, WORLD_H, T, hash2, isWater } from './world.js';
 import { VW, VH, VEHICLES } from './game.js';
 
