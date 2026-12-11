@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <title>Penjelajah Dunia Mini</title>
+  <meta name="description" content="Game 2D pixel penjelajah dunia: naik mobil, motor, kapal, kereta, pesawat, dan jet untuk menemukan landmark dan menjelajahi kota United Valu. Dibuat dengan HTML dan JavaScript murni.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="stage"></div>
+
+  <div id="topbtns">
+    <button id="menu-btn" aria-label="Buka menu">&#9776; MENU</button>
+    <button id="fs" title="Layar penuh (F)" aria-label="Layar penuh">&#9974;</button>
+  </div>
+
+  <div id="touch" aria-label="Kontrol sentuh">
+    <div class="dpad">
+      <button class="up" data-hold="gas" aria-label="Maju / atas">&#9650;</button>
+      <button class="lf" data-hold="left" aria-label="Kiri">&#9664;</button>
+      <button class="dn" data-hold="brake" aria-label="Rem / bawah">&#9660;</button>
+      <button class="rt" data-hold="right" aria-label="Kanan">&#9654;</button>
+    </div>
+    <div class="acts">
+      <button data-act="enter" aria-label="Naik atau turun kendaraan / mulai">ENTER</button>
+      <button data-hold="hand" aria-label="Rem tangan">REM TANGAN</button>
+    </div>
+  </div>
+
+  <div id="menu" hidden role="dialog" aria-modal="true" aria-labelledby="menu-title">
+    <div class="card">
+      <button id="menu-x" aria-label="Tutup menu">&#10005;</button>
+      <h2 id="menu-title">MENU</h2>
+      <p class="sub">Munculkan kendaraan di dekatmu (turun dulu dari kendaraan):</p>
+      <div id="menu-grid" class="grid"></div>
+      <p id="menu-msg" role="status"></p>
+      <div class="row">
+        <button id="opt-sound">SUARA: ON</button>
+        <button id="opt-touch">TOMBOL LAYAR: ON</button>
+        <button id="opt-full">LAYAR PENUH</button>
+      </div>
+      <p class="help">Kereta hanya bisa muncul di Pulau Kereta (naik kapal ke pulau penuh rel). Esc / X untuk menutup.</p>
+    </div>
+  </div>
+
+  <noscript>Game ini membutuhkan JavaScript.</noscript>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+html, body { margin: 0; height: 100%; background: #0b0d1a; overflow: hidden; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-tap-highlight-color: transparent; font-family: monospace; color: #dfe6f5; }
+#stage { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+#stage canvas { image-rendering: pixelated; image-rendering: crisp-edges; display: block; }
+
+button { font-family: monospace; cursor: pointer; }
+#topbtns { position: fixed; top: 6px; left: 50%; transform: translateX(-50%); display: flex; gap: 6px; z-index: 5; }
+#topbtns button { height: 30px; border: 1px solid rgba(255,255,255,.45); border-radius: 6px; background: rgba(20,22,44,.6); color: #fff; font-size: 13px; font-weight: bold; padding: 0 10px; }
+#topbtns button:hover { background: rgba(255,205,117,.35); }
+#fs { width: 34px; padding: 0; font-size: 16px; }
+
+#touch { display: none; }
+body.touch #touch { display: block; }
+#touch button { border: 2px solid rgba(255,255,255,.5); border-radius: 14px; background: rgba(20,22,44,.55); color: #fff; font: bold 14px monospace; touch-action: none; }
+#touch button:active { background: rgba(255,205,117,.6); }
+.dpad { position: fixed; left: max(10px, env(safe-area-inset-left)); bottom: max(10px, env(safe-area-inset-bottom)); display: grid; grid-template-columns: repeat(3, 58px); grid-template-rows: repeat(2, 58px); gap: 4px; }
+.dpad .up { grid-column: 2; grid-row: 1; } .dpad .lf { grid-column: 1; grid-row: 2; }
+.dpad .dn { grid-column: 2; grid-row: 2; } .dpad .rt { grid-column: 3; grid-row: 2; }
+.acts { position: fixed; right: max(10px, env(safe-area-inset-right)); bottom: max(10px, env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 6px; }
+.acts button { width: 92px; height: 58px; font-size: 13px; }
+
+#menu { position: fixed; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; background: rgba(5,6,16,.72); touch-action: auto; }
+#menu[hidden] { display: none; }
+#menu .card { position: relative; width: min(92vw, 420px); max-height: 90vh; overflow: auto; box-sizing: border-box; padding: 18px 16px 14px; background: #1a1c33; border: 3px solid #5c6a99; border-radius: 12px; box-shadow: 0 8px 30px rgba(0,0,0,.6); }
+#menu h2 { margin: 0 0 6px; color: #ffcd75; letter-spacing: 3px; }
+#menu .sub, #menu .help { margin: 6px 0; font-size: 12px; color: #94b0c2; }
+#menu-x { position: absolute; top: 8px; right: 8px; width: 34px; height: 34px; border: 2px solid #b13e53; border-radius: 8px; background: #3a1c2a; color: #fff; font-size: 18px; line-height: 1; }
+#menu-x:hover { background: #b13e53; }
+#menu .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 10px 0; }
+#menu .grid button, #menu .row button { padding: 12px 6px; border: 2px solid #5c6a99; border-radius: 8px; background: #26294a; color: #fff; font-size: 14px; font-weight: bold; }
+#menu .grid button:hover, #menu .row button:hover { background: #3b4170; border-color: #ffcd75; }
+#menu-msg { min-height: 16px; margin: 4px 0; color: #ef7d57; font-size: 13px; font-weight: bold; }
+#menu .row { display: flex; flex-wrap: wrap; gap: 6px; }
+#menu .row button { flex: 1 1 auto; padding: 8px 6px; font-size: 12px; }
